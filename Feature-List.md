@@ -30,10 +30,12 @@ Plantsy is a plant themed clone of Etsy
 * Logged in user can create a review.
 * Review owner can edit/delete review.
 
-### 5. Categories
+### 5. Shop
 
-* Shop owner can add category to listing.
-* User can search items by category.
+* User can Create a shop.
+* User can Edit a shop.
+* User can Delete a Shop.
+* User can add items to a Shop.
 
 ## Bonus Features
 
